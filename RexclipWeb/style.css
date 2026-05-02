@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #111;
+  color: white;
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: #222;
+  padding: 10px;
+}
+
+.main {
+  flex: 1;
+  padding: 10px;
+}
+
+video {
+  width: 100%;
+  max-height: 400px;
+  background: black;
+}
+
+.controls {
+  margin: 10px 0;
+}
+
+#timeline {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+}
+
+.clip {
+  background: #00aaff;
+  padding: 10px;
+  cursor: pointer;
+  min-width: 120px;
+}
+
+.clip.selected {
+  background: red;
+}
